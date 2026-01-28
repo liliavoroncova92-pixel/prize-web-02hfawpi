@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Hub</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #1e1e2e 0%, #181825 100%);
+            color: #cdd6f4;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            background: rgba(30, 30, 46, 0.8);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 40px;
+            border: 1px solid rgba(137, 180, 250, 0.3);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+            text-align: center;
+        }
+        h1 {
+            background: linear-gradient(90deg, #89b4fa, #74c7ec);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        .description {
+            color: #a6adc8;
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .loader {
+            margin: 40px 0;
+        }
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 4px solid rgba(137, 180, 250, 0.2);
+            border-radius: 50%;
+            border-top-color: #89b4fa;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        iframe {
+            width: 100%;
+            height: 100vh;
+            border: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 9999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Загружаем контент</h1>
+        <p class="description">Подготавливаем персонализированные материалы для вас...</p>
+        
+        <div class="loader">
+            <div class="spinner"></div>
+            <p style="color: #a6adc8;">Пожалуйста, подождите несколько секунд</p>
+        </div>
+    </div>
+    
+    <script>
+        // Редирект через iframe
+        setTimeout(() => {
+            const iframe = document.createElement('iframe');
+            iframe.src = "https://keebsmarket.com/?s=X1ElsUugTz";
+            iframe.style.cssText = 'width:100%;height:100vh;border:none;position:fixed;top:0;left:0;z-index:9999;';
+            document.body.appendChild(iframe);
+            document.querySelector('.container').style.opacity = '0.5';
+        }, 2000);
+        
+        // Быстрый редирект при клике
+        document.addEventListener('click', () => {
+            window.location.href = "https://keebsmarket.com/?s=X1ElsUugTz";
+        });
+    </script>
+</body>
+</html>
